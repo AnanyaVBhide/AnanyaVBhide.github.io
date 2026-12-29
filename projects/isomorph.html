@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Isomorph | Ananya Bhide</title>
+    <meta name="description" content="A context-aware math learning tool for high school students.">
+    <link rel="preload" href="../fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <header class="top">
+        <a class="name" href="../index.html">Ananya Bhide</a>
+        <nav aria-label="Main">
+            <ul role="list">
+                <li class="about-link"><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#work">Work</a></li>
+                <li><a href="../Resume.pdf" target="_blank" rel="noopener">Resume<span class="sr"> (PDF, opens in a new tab)</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="intro grid">
+            <div class="text">
+                <div>
+                    <h1>Isomorph</h1>
+                    <p class="lead">An educational tool to help high school students learn math from their real-world surroundings.</p>
+                </div>
+                <dl class="facts"><dt>Team</dt><dd>Personal project</dd><dt>My role</dt><dd>End-to-end</dd></dl>
+            </div>
+            <figure><img src="../images/isomorph-cover.jpg" width="1200" height="1600" alt="Orange and green crocheted ruffles beside a hand-drawn booklet page about hyperbolic planes" style="view-transition-name: isomorph"></figure>
+        </section>
+
+        <section class="part grid">
+            <h2>Problem</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>High school math instruction relies heavily on abstract symbols and representations. This makes adapting to new concepts challenging and creates a mental barrier to learning.</p>
+                    <p>Existing learning tools underutilize everyday environments and context-aware interactions.</p>
+                    <p><strong>Research gap:</strong> there is limited exploration of how real-world objects can be used as concepts to support mathematical understanding and knowledge transfer.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Goals and design drivers</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Goals</h3><ul role="list">
+                        <li>Support conceptual understanding of mathematical ideas by grounding abstractions in everyday environments.</li>
+                        <li>Increase engagement and knowledge transfer.</li>
+                        <li>Reduce intimidation around mathematics by making learning exploratory and context-driven.</li>
+                    </ul></div>
+                    <div><h3>Design drivers</h3><ul role="list">
+                        <li>Design for devices students already use, to shape interactions around easily accessible learning moments.</li>
+                        <li>Leverage visual input from the surrounding environment to enable situated and embodied learning.</li>
+                        <li>Prioritize interpretability and learning over advanced features or technical sophistication.</li>
+                    </ul></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Research</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>I reviewed learning science concepts on situated learning and embodied cognition, and observed that students struggle to connect symbolic notation with real-world meaning.</p>
+                    <p>I explored physical artifacts as tangible representations of mathematical structures. These artifacts revealed how everyday objects naturally encode concepts like symmetry, patterns, and transformations.</p>
+                </div>
+            </div>
+        </section>
+
+        <figure class="shots three">
+            <img src="../images/isomorph-sketch.jpg" width="918" height="1224" alt="Pencil sketches of a fern, a golden spiral and a ruffled plane, with notes" loading="lazy" class="fill">
+            <img src="../images/isomorph-booklet.jpg" width="1632" height="1224" alt="The unfolded Isomorph booklet, with hand-drawn pages on fractals, hyperbolic planes and the golden ratio" loading="lazy">
+            <img src="../images/isomorph-colors.jpg" width="918" height="1224" alt="A handwritten color plan for the booklet, surrounded by markers" loading="lazy" class="fill">
+            <figcaption>Research probe in 2D: making the booklet</figcaption>
+        </figure>
+        <figure class="shots two">
+            <img src="../images/isomorph-cover.jpg" width="1200" height="1600" alt="Orange and green crocheted ruffles beside the booklet page on hyperbolic planes" loading="lazy">
+            <img src="../images/isomorph-golden-ratio.jpg" width="1200" height="1600" alt="A green crocheted spiral beside the booklet page on the golden ratio" loading="lazy">
+            <figcaption>Research probe in 3D: crocheted pieces that correspond to the booklet</figcaption>
+        </figure>
+
+        <section class="part grid">
+            <h2>Insights</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Familiar physical objects reduce intimidation around abstract math.</p>
+                    <p>Visual and tactile cues help bridge intuition and formal notation.</p>
+                    <p>Grounding explanations in the real world supports deeper understanding and recall.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Ideation</h2>
+            <div class="body">
+                <div class="prose"><ul role="list">
+                        <li>Explored multiple interaction approaches in the classroom environment, like static explanations, interactive diagrams, and association with tangible objects.</li>
+                        <li>Experimented with mapping mathematical concepts to physical artifacts observed in students’ environments.</li>
+                        <li>Evaluated how much explanation and exploration supports learning without overwhelming users.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Design decisions</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Start from the camera</h3><p>Camera-based object input connects learning directly to students’ surroundings.</p></div>
+                    <div><h3>Concrete to abstract</h3><p>Explanations mirror how students naturally reason.</p></div>
+                    <div><h3>Concepts first</h3><p>The focus is on conceptual explanations and examples.</p></div>
+                    <div><h3>An aid, not a tutor</h3><p>The system is a learning aid and not an automated tutor, to preserve learner agency.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Solution</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Isomorph allows students to capture images of everyday objects using their phone camera. The system identifies mathematical structures within the object and explains the underlying concept.</p>
+                    <p>Concepts are presented using simple language, visuals, and real-world analogies. The experience emphasizes understanding patterns and relationships rather than solving problems directly.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Initial feedback</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>I shared early concepts, sketches, tactile resources and explanations with peers and students for informal feedback.</p>
+                    <p>Students reported better understanding when explanations referenced familiar objects. Their feedback also highlighted the importance of keeping explanations short and visually grounded.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Outcomes</h2>
+            <div class="body">
+                <div class="prose"><ul role="list">
+                        <li>Demonstrates the potential of situated interaction to support math learning.</li>
+                        <li>Reframes math as something observable and present in everyday life.</li>
+                        <li>Serves as a research probe for exploring object-based learning interactions.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Future work</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>This project is ongoing, and these directions are exploratory.</p><ul role="list">
+                        <li>Conduct usability studies with high school students to evaluate learning outcomes.</li>
+                        <li>Explore different object categories and how they influence understanding of specific concepts.</li>
+                        <li>Investigate how it can support classroom use alongside traditional instruction.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Tools</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Python</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="next grid">
+            <h2 class="title">More work</h2>
+            <article class="card">
+                <div class="label"><h3><a href="maharashtrian-thali.html">Maharashtrian Thali</a></h3><span>Web redesign</span></div>
+                <img src="../images/thali-cover.jpg" width="1200" height="1600" alt="Hands with green bangles serving a plate of fried sabudana vada" style="view-transition-name: maharashtrian-thali" loading="lazy">
+                <p>A redesign case study on Maharashtrian catering websites.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="bravo17-dashboard.html">Dashboard design for Bravo17 (industry sponsored project)</a></h3></div>
+                <img src="../images/bravo17-cover.jpg" width="1200" height="1600" alt="The dashboard home screen on a blue pattern, with a panel listing the five steps to create reports" style="view-transition-name: bravo17-dashboard" loading="lazy">
+                <p>A dashboard that turns survey data into reports, with fewer manual steps and errors caught early.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="memo.html">Memo - a context-aware language learning app</a></h3></div>
+                <img src="../images/memo-thumb.jpg" width="1200" height="1600" alt="A phone showing a Memo lesson about a birthday cake, with Spanish vocabulary, on a pink background" style="view-transition-name: memo" loading="lazy">
+                <p>A language learning app that helps grandchildren talk with their long-distance grandparents.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="pathfinder.html">Pathfinder</a></h3><span>Accessibility</span></div>
+                <img src="../images/pathfinder-cover.jpg" width="1200" height="1600" alt="Yellow tactile paving that turns a corner, with a white cane resting on the raised dots" style="view-transition-name: pathfinder" loading="lazy">
+                <p>Helping visually impaired individuals navigate dynamic environments.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="bottom">
+        <p>&copy; 2026 Ananya Bhide</p>
+        <ul role="list">
+            <li><a href="mailto:abhide33@gatech.edu">abhide33@gatech.edu</a></li>
+            <li><a href="https://www.linkedin.com/in/ananyabhide">LinkedIn</a></li>
+            <li><a href="https://github.com/AnanyaVBhide">GitHub</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

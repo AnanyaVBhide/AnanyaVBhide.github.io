@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Snout &amp; About | Ananya Bhide</title>
+    <meta name="description" content="A pet health tracker to help users care for their pets.">
+    <link rel="preload" href="../fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <header class="top">
+        <a class="name" href="../index.html">Ananya Bhide</a>
+        <nav aria-label="Main">
+            <ul role="list">
+                <li class="about-link"><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#work">Work</a></li>
+                <li><a href="../Resume.pdf" target="_blank" rel="noopener">Resume<span class="sr"> (PDF, opens in a new tab)</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="intro grid">
+            <div class="text">
+                <div>
+                    <h1>Snout &amp; About</h1>
+                    <p class="lead">An intuitive pet health tracker that centralizes wellness data, reminders, and insights for better pet care.</p>
+                </div>
+                <dl class="facts"><dt>Team</dt><dd>Personal project</dd><dt>My role</dt><dd>End-to-end</dd></dl>
+            </div>
+            <figure><img src="../images/snout-cover.jpg" width="1200" height="1600" alt="A smiling black, white and tan dog sitting on a bed" style="view-transition-name: snout-and-about"><figcaption>Photo: Kara Eads, Unsplash</figcaption></figure>
+        </section>
+
+        <section class="part grid">
+            <h2>Problem</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>While developing a medical diagnosis system for humans, I recognized how central communication is to healthcare workflows. This revealed a fundamental challenge in pet healthcare: animals cannot articulate symptoms, leaving caregivers to rely on subjective observation.</p>
+                    <p>Pet owners and foster caregivers therefore lack access to consistent and objective health data that could support early detection and preventive care. Existing pet health solutions primarily function as intermediaries for manually submitted reports rather than as active monitoring systems.</p>
+                    <p>The absence of personalized data collection limits timely intervention. It also places cognitive and observational burden on users, making pet healthcare largely reactive rather than proactive.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Goals and constraints</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Goals</h3><ul role="list">
+                        <li>Support real-time, accurate monitoring of pet health to enable early intervention.</li>
+                        <li>Reduce caregiver cognitive load by shifting from subjective observation to objective data.</li>
+                    </ul></div>
+                    <div><h3>Constraints</h3><ul role="list">
+                        <li>Technology: a mobile app in communication with accessible hardware sensors.</li>
+                        <li>Resources: a solo project with no external funding, prioritizing feasibility and scalability.</li>
+                    </ul></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Research</h2>
+            <div class="body">
+                <div class="cols" style="--n: 3">
+                    <div><h3>Caregiver interviews</h3><p>I spoke to pet owners who struggled to interpret their pet’s health signals. They frequently relied on online advice or homemade remedies due to a lack of clear and reliable resources.</p></div>
+                    <div><h3>Contextual insights</h3><p>In India, many pets are adopted stray animals. Caregivers often do not have the resources for regular veterinary visits. Existing online information is largely tailored to domestic breeds and fails to account for these constraints.</p></div>
+                    <div><h3>Design implication</h3><p>These factors motivated a low-cost and easily accessible solution focused on continuous health awareness rather than expensive or frequent clinical care.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Ideation</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>I compared manual health report entry, camera-based monitoring, and sensor-based approaches by consulting pet caregivers about usability and effort. They preferred sensor-based solutions, for reduced manual effort and more consistent data logging.</p>
+                    <p>I then explored low-cost, wireless sensors that could be clipped onto a pet’s collar, harness, or vest to support passive health monitoring.</p>
+                    <p><strong>Design implication:</strong> prioritize passive, wearable sensing that minimizes caregiver effort while remaining affordable and adaptable to different pet types.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Design decisions</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Passive sensors over manual logging</h3><p>Reduces caregiver cognitive load and improves data consistency.</p></div>
+                    <div><h3>Rules over machine learning</h3><p>A deliberate trade-off to keep computation lightweight for on-device use, and to preserve data privacy by avoiding cloud processing.</p></div>
+                    <div><h3>Low-cost, clip-on wearables</h3><p>Easier access for resource-constrained households and foster caregivers.</p></div>
+                    <div><h3>Multiple pet profiles</h3><p>Accommodates foster care, where caregivers manage multiple animals within a single system.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Design exploration</h2>
+            <div class="prose">
+                    <p>I’m translating research insights and design decisions into interaction wireframes, and using low-fidelity prototypes to evaluate clarity, trust, and cognitive load.</p>
+                    <p>Iterations will be guided by early feedback from pet caregivers.</p>
+            </div>
+            <figure style="grid-column: span 2"><img src="../images/snout-wireframes.jpg" width="753" height="780" alt="Snout &amp; About wireframes: a pink splash screen, a pet profile with heart rate monitor, activity tracker and alerts, and a list of three pets" loading="lazy"><figcaption>First iteration of wireframes, made in Figma</figcaption></figure>
+        </section>
+
+        <section class="part grid">
+            <h2>Reflection</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Designing for non-verbal users shifted the focus from medical diagnosis to awareness, interpretability, and caregiver trust.</p>
+                    <p>Ethical considerations emerged around over-reliance on automated indicators, which emphasizes the need to clearly communicate uncertainty and limitations.</p>
+                    <p>Data privacy and ownership are central design concerns, so it is important to prioritize on-device processing.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Research questions</h2>
+            <div class="body">
+                <div class="prose"><ul role="list">
+                        <li>How do caregivers interpret and act on non-diagnostic health indicators?</li>
+                        <li>What interaction designs best support trust without creating false authority?</li>
+                        <li>How do cost and caregiving context influence long-term adoption?</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Future work</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>This project is ongoing. These directions are exploratory and may evolve as development progresses.</p><ul role="list">
+                        <li>Conduct longitudinal field studies with pet owners and foster caregivers to evaluate usability, trust, and sustained engagement over time.</li>
+                        <li>Investigate hybrid inference approaches that balance lightweight on-device processing with optional, privacy-preserving analytics.</li>
+                        <li>Incorporate veterinary feedback loops to support interpretability and responsible caregiver decision-making.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Tools</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Figma, Python</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="next grid">
+            <h2 class="title">More work</h2>
+            <article class="card">
+                <div class="label"><h3><a href="isomorph.html">Isomorph</a></h3><span>Math learning</span></div>
+                <img src="../images/isomorph-cover.jpg" width="1200" height="1600" alt="Orange and green crocheted ruffles beside a hand-drawn booklet page about hyperbolic planes" style="view-transition-name: isomorph" loading="lazy">
+                <p>A context-aware math learning tool for high school students.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="maharashtrian-thali.html">Maharashtrian Thali</a></h3><span>Web redesign</span></div>
+                <img src="../images/thali-cover.jpg" width="1200" height="1600" alt="Hands with green bangles serving a plate of fried sabudana vada" style="view-transition-name: maharashtrian-thali" loading="lazy">
+                <p>A redesign case study on Maharashtrian catering websites.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="bravo17-dashboard.html">Dashboard design for Bravo17 (industry sponsored project)</a></h3></div>
+                <img src="../images/bravo17-cover.jpg" width="1200" height="1600" alt="The dashboard home screen on a blue pattern, with a panel listing the five steps to create reports" style="view-transition-name: bravo17-dashboard" loading="lazy">
+                <p>A dashboard that turns survey data into reports, with fewer manual steps and errors caught early.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="memo.html">Memo - a context-aware language learning app</a></h3></div>
+                <img src="../images/memo-thumb.jpg" width="1200" height="1600" alt="A phone showing a Memo lesson about a birthday cake, with Spanish vocabulary, on a pink background" style="view-transition-name: memo" loading="lazy">
+                <p>A language learning app that helps grandchildren talk with their long-distance grandparents.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="bottom">
+        <p>&copy; 2026 Ananya Bhide</p>
+        <ul role="list">
+            <li><a href="mailto:abhide33@gatech.edu">abhide33@gatech.edu</a></li>
+            <li><a href="https://www.linkedin.com/in/ananyabhide">LinkedIn</a></li>
+            <li><a href="https://github.com/AnanyaVBhide">GitHub</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

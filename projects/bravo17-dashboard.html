@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bravo17 Dashboard | Ananya Bhide</title>
+    <meta name="description" content="A dashboard that turns survey data into reports, with fewer manual steps and errors caught early.">
+    <link rel="preload" href="../fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <header class="top">
+        <a class="name" href="../index.html">Ananya Bhide</a>
+        <nav aria-label="Main">
+            <ul role="list">
+                <li class="about-link"><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#work">Work</a></li>
+                <li><a href="../Resume.pdf" target="_blank" rel="noopener">Resume<span class="sr"> (PDF, opens in a new tab)</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="intro grid">
+            <div class="text">
+                <div>
+                    <h1>Bravo17 Dashboard</h1>
+                    <p class="lead">A dashboard that turns survey data into finished reports, with fewer manual steps and errors caught early.</p>
+                </div>
+                <dl class="facts"><dt>Team</dt><dd>Echo O’Connor, Mikaela Castillo, Akhila Gadamsetty, Ananya Bhide</dd><dt>My role</dt><dd>UX research, survey lead, first prototype</dd><dt>Industry Sponsor</dt><dd><a href="https://www.bravo17digital.com/">Bravo17</a></dd></dl>
+            </div>
+            <figure><img src="../images/bravo17-cover.jpg" width="1200" height="1600" alt="The dashboard home screen on a blue pattern, with a panel listing the five steps to create reports" style="view-transition-name: bravo17-dashboard"></figure>
+        </section>
+
+        <section class="part grid">
+            <h2>Problem</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Bravo17 surveys employees at a federal agency about the software they use at work. After each survey, a small team cleans the data, builds the charts, checks everything, and sends every application team its own Excel report.</p>
+                    <p>Much of that work is manual. Each round already produces more than 40 reports, and the number is expected to pass 100.</p>
+                    <p><strong>How might we improve the efficiency and experience of Bravo17 employees working with the survey data processing pipeline?</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Research</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Contextual inquiry</h3><p>2 sessions of 50 to 60 minutes. We watched employees clean and process data, and asked questions as they worked.</p></div>
+                    <div><h3>Interviews</h3><p>2 hour-long interviews with Bravo17 employees, and a 90-minute interview with a data processing expert.</p></div>
+                    <div><h3>Survey</h3><p>23 complete responses from people who handle data at work, on their tools, automation, and recurring problems.</p></div>
+                    <div><h3>Comparative analysis</h3><p>40 tools across 9 stages of the pipeline, combined into 3 candidate workflows and checked against the team’s constraints.</p></div>
+                </div>
+                <div class="prose">
+                    <p>From the people who do this job, we learned five things that shape it.</p><ul role="list">
+                        <li>Automation still needs human supervision.</li>
+                        <li>Manual effort and distractions slow the work down. Waiting for data to load breaks people’s focus.</li>
+                        <li>Limits on tools and file sharing complicate the workflow.</li>
+                        <li>Reports are shaped by what each application team needs.</li>
+                        <li>Onboarding works well, but depends on knowing the history of the process.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Requirements</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>We mapped the findings to 14 user needs, each with a design implication. They fall into four groups.</p>
+                </div>
+                <div class="cols" style="--n: 2">
+                    <div><h3>Automate carefully</h3><p>Cut the time spent on manual checks while keeping quality high, and rely less on any one person to catch every mistake.</p></div>
+                    <div><h3>Save time and attention</h3><p>Reduce waiting, tedium and complexity, and suit different ways of working.</p></div>
+                    <div><h3>Respect the constraints</h3><p>Work with the tools people have and the access they are allowed.</p></div>
+                    <div><h3>Serve the readers</h3><p>Keep the reports engaging, relevant, and up to the current standard.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>From sketch to prototype</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Three of us sketched four concepts each. I also mapped the flow between people and system, to find where manual steps could go. We combined the strongest ideas into one dashboard, then tested it with employees at each stage: two sessions on sketches and one on wireframes.</p>
+                </div>
+                <ol class="stages" role="list">
+                    <li><img src="../images/bravo17-sketch.jpg" width="1060" height="712" alt="Ink sketch of a home page with a side menu and three progress rings for reports generated, reviewed and shared" loading="lazy"><p>Sketch</p></li>
+                    <li><img src="../images/bravo17-wireframe.webp" width="844" height="580" alt="Wireframe of the same home page with three empty progress rings and a row of report cards" loading="lazy"><p>Wireframe</p></li>
+                    <li><img src="../images/bravo17-overview.webp" width="2048" height="1759" alt="Final home page with a notice about flagged reports, progress rings, totals, recent reports and a five-step guide" loading="lazy"><p>Prototype</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>What feedback changed</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Finding your place</h3><p>People got lost between steps, so we added a step tracker and kept the navigation buttons in one place.</p></div>
+                    <div><h3>Seeing the detail</h3><p>Small previews were no use for checking a report, so reports and charts open full screen.</p></div>
+                    <div><h3>Choosing how much to run</h3><p>People wanted control over how many reports to make at once, so they can choose the applications and survey rounds.</p></div>
+                    <div><h3>Reading comfortably</h3><p>We raised font sizes and contrast to follow WCAG AA, and added data tables beside the charts for screen readers.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="band blue">
+            <h2>Five steps from raw data to finished reports</h2>
+            <p>Upload the data, check it, generate the charts, check those, then create the reports. A tracker shows where you are, and you can step back to fix something without starting over.</p>
+        </section>
+
+        <section class="part grid">
+            <h2>Catch errors early</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>The dashboard checks the file before any chart is made. It flags column names that don’t match, stray spaces, and missing or invalid answers, and suggests a fix for each one. You can accept them one by one or all together, and undo if needed.</p>
+                </div>
+                <figure class="shot"><img src="../images/bravo17-check-data.webp" width="1066" height="826" alt="Data table with three highlighted cells, each with a suggested fix, and two messages explaining the errors" loading="lazy"><figcaption>Checking the data. Names and values in all screens are placeholders.</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Adjust the charts</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Every report starts with the same five charts, so the output stays consistent. People can still reorder them, fix an axis, or switch to a color-blind safe palette.</p>
+                </div>
+                <figure class="shot"><img src="../images/bravo17-check-charts.webp" width="824" height="760" alt="List of five charts beside a column chart with settings for title, axis range, chart type and legend" loading="lazy"><figcaption>Checking and customizing a chart</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Review in one place</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Reviewers used to send corrections by message. Here, a flagged report shows the reviewer’s note, what was entered, and what it should be. Once it’s fixed, one button sends it back.</p>
+                </div>
+                <figure class="shot"><img src="../images/bravo17-review.webp" width="2048" height="1422" alt="A report flagged because a chart axis cuts off data, with the reviewer’s note, the suggested correction and a Resubmit for review button" loading="lazy"><figcaption>A report flagged for correction</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>The finished report</h2>
+            <div class="body">
+                <figure class="shot"><img src="../images/bravo17-report.webp" width="1311" height="1030" alt="Report page with total responses, average score, a short summary, and the first two charts" loading="lazy"><figcaption>Top of a generated report</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Evaluation</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Expert review</h3><p>Four evaluators rated the first prototype against Nielsen’s 10 usability heuristics. It averaged 60 out of 100. The weakest areas were unfamiliar terms (41) and preventing errors (47). We revised the prototype before testing it with employees.</p></div>
+                    <div><h3>Usability testing</h3><p>Four Bravo17 employees created a set of reports and corrected a flagged one. They rated ease of use 3.9 and 4.1 out of 5. Three completed the System Usability Scale, averaging 87.5 out of 100.</p></div>
+                </div>
+                <div class="prose">
+                    <p>Everyone who completed the survey strongly agreed they would like to use the system often. With so few people doing this job, these scores are a signal and not proof.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>What still needs work</h2>
+            <div class="body">
+                <div class="prose"><ul role="list">
+                        <li>Show a clearer next step when something is wrong, and confirm when it has been fixed.</li>
+                        <li>Make previews larger and cut the amount of text on busy screens.</li>
+                        <li>Limit manual edits, so nobody can change the data by accident.</li>
+                        <li>Move reports beyond summary, toward the analysis application teams need.</li>
+                        <li>Build the back end so the system can run locally or on an approved network. The prototype doesn’t process real data yet.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>My contribution</h2>
+            <div class="body">
+                <div class="prose"><ul role="list">
+                        <li>Helped design the survey, expanded outreach to respondents, and analyzed the responses.</li>
+                        <li>Co-ran an employee interview and led a concept feedback session.</li>
+                        <li>Sketched four concepts and mapped the flow between people and system.</li>
+                        <li>Built the first prototype.</li>
+                        <li>Led recruitment for the expert review.</li>
+                        <li>Took notes in a usability session, analyzed it, and helped turn the findings into recommendations.</li>
+                    </ul>
+                </div>
+                <p class="credit">We used Figma Make to turn our wireframes into a first clickable prototype, then edited it by hand and with Claude. Figma’s AI and Google Gemini helped produce some wireframe images.</p>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Tools</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Figma, Figma Make, Claude, Qualtrics</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="next grid">
+            <h2 class="title">More work</h2>
+            <article class="card">
+                <div class="label"><h3><a href="memo.html">Memo - a context-aware language learning app</a></h3></div>
+                <img src="../images/memo-thumb.jpg" width="1200" height="1600" alt="A phone showing a Memo lesson about a birthday cake, with Spanish vocabulary, on a pink background" style="view-transition-name: memo" loading="lazy">
+                <p>A language learning app that helps grandchildren talk with their long-distance grandparents.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="pathfinder.html">Pathfinder</a></h3><span>Accessibility</span></div>
+                <img src="../images/pathfinder-cover.jpg" width="1200" height="1600" alt="Yellow tactile paving that turns a corner, with a white cane resting on the raised dots" style="view-transition-name: pathfinder" loading="lazy">
+                <p>Helping visually impaired individuals navigate dynamic environments.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="snout-and-about.html">Snout &amp; About</a></h3><span>Pet health</span></div>
+                <img src="../images/snout-cover.jpg" width="1200" height="1600" alt="A smiling black, white and tan dog sitting on a bed" style="view-transition-name: snout-and-about" loading="lazy">
+                <p>A pet health tracker to help users care for their pets.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="isomorph.html">Isomorph</a></h3><span>Math learning</span></div>
+                <img src="../images/isomorph-cover.jpg" width="1200" height="1600" alt="Orange and green crocheted ruffles beside a hand-drawn booklet page about hyperbolic planes" style="view-transition-name: isomorph" loading="lazy">
+                <p>A context-aware math learning tool for high school students.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="bottom">
+        <p>&copy; 2026 Ananya Bhide</p>
+        <ul role="list">
+            <li><a href="mailto:abhide33@gatech.edu">abhide33@gatech.edu</a></li>
+            <li><a href="https://www.linkedin.com/in/ananyabhide">LinkedIn</a></li>
+            <li><a href="https://github.com/AnanyaVBhide">GitHub</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

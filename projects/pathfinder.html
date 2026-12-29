@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pathfinder | Ananya Bhide</title>
+    <meta name="description" content="Helping visually impaired individuals navigate dynamic environments.">
+    <link rel="preload" href="../fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <header class="top">
+        <a class="name" href="../index.html">Ananya Bhide</a>
+        <nav aria-label="Main">
+            <ul role="list">
+                <li class="about-link"><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#work">Work</a></li>
+                <li><a href="../Resume.pdf" target="_blank" rel="noopener">Resume<span class="sr"> (PDF, opens in a new tab)</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="intro grid">
+            <div class="text">
+                <div>
+                    <h1>Pathfinder</h1>
+                    <p class="lead">A navigation guide for visually impaired users.</p>
+                </div>
+                <dl class="facts"><dt>Team</dt><dd>Ananya Bhide, Amrita Pochiraju, Dhruv Pandey</dd><dt>My role</dt><dd>Team lead, research lead, user testing lead, developer</dd></dl>
+            </div>
+            <figure><img src="../images/pathfinder-cover.jpg" width="1200" height="1600" alt="Yellow tactile paving that turns a corner, with a white cane resting on the raised dots" style="view-transition-name: pathfinder"></figure>
+        </section>
+
+        <section class="part grid">
+            <h2>Problem</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Visually impaired individuals struggle to navigate unfamiliar and dynamic environments, especially real-time obstacles like stairs, potholes, uneven terrain, or moving objects.</p>
+                    <p>Existing navigation and assistive tools focus on route-level guidance or static infrastructure, offering limited real-time awareness and reduced effectiveness in outdoor or crowded settings.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Proposal</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>We propose a wearable navigation system, such as a vest attachment, that combines computer vision, GPS navigation, and audio feedback to safely guide visually impaired users.</p>
+                    <p>The system uses real-time camera input to detect obstacles and hazards while providing context-aware audio alerts and turn-by-turn directions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>How it works</h2>
+            <div class="body">
+                <ol role="list" class="steps">
+                    <li><h3>Input</h3><p>Collect real-time data using cameras and microphones embedded on a wearable on the body.</p></li>
+                    <li><h3>Data processing</h3><p>Use the collected data to determine location (for route navigation) and surrounding objects (for the alert system).</p></li>
+                    <li><h3>Navigation</h3><p>Use the inferred location for further navigation in outdoor settings.</p></li>
+                    <li><h3>Identify issues</h3><p>Use collected camera data to estimate distance from potential threats such as obstructions or uneven terrain.</p></li>
+                    <li><h3>Output</h3><p>Audio-based alerts and navigation for route guidance, as well as immediate action for obstructions or moving objects.</p></li>
+                </ol>
+                <div class="prose"><h3>Planned tech stack</h3><ul role="list">
+                        <li>ML models, such as tinyML, to run on a mobile device</li>
+                        <li>Hardware sensors, such as a camera and mic</li>
+                        <li>Maps for routing outdoors</li>
+                        <li>A communication interface between the sensors and the model</li>
+                        <li>An audio processing pipeline</li>
+                    </ul></div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Key features</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Real-time obstacle detection</h3><ul role="list">
+                        <li>Detects obstacles such as pedestrians, vehicles, poles, walls, and stairs</li>
+                        <li>Identifies dangerous terrain like potholes, uneven surfaces, or open drains</li>
+                    </ul></div>
+                    <div><h3>Environmental awareness</h3><ul role="list">
+                        <li>Alerts users about approaching hazards, such as low-hanging objects and crowded zones</li>
+                        <li>Gives distance-based warnings, such as “Obstacle 2 meters ahead”</li>
+                    </ul></div>
+                    <div><h3>Navigation assistance</h3><ul role="list">
+                        <li>GPS-based route guidance to a specified destination</li>
+                        <li>Audio-based turn-by-turn instructions</li>
+                    </ul></div>
+                    <div><h3>Hands-free interaction</h3><ul role="list">
+                        <li>Audio input and output for commands and feedback</li>
+                    </ul></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>What makes it different</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Accessibility-first design</h3><p>Avoids reliance on LiDAR, which is limited to high-end devices, such as iPhone Pro models, and restricted APIs. Uses standard RGB cameras, making the system affordable and widely deployable.</p></div>
+                    <div><h3>Context-aware alerts</h3><p>Prioritizes critical obstacles and hazards to reduce cognitive overload and improve usability for visually impaired users.</p></div>
+                    <div><h3>Modular wearable</h3><p>Designed to work across multiple form factors: clipped onto any clothing or held as comfortable, so sensor placement adapts to different mobility needs and environments.</p></div>
+                    <div><h3>Hybrid intelligence</h3><p>Combines map-based navigation (macro guidance) with real-time vision-based hazard detection (micro safety).</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Evaluation plan</h2>
+            <div class="body">
+                <ol role="list" class="steps">
+                    <li><h3>Literature review</h3><p>Define key mobility challenges and accessibility gaps in real-world navigation, and identify pain points.</p></li>
+                    <li><h3>Participant survey</h3><p>Survey visually impaired users where possible, supplemented by online surveys with other users and accessibility experts.</p></li>
+                    <li><h3>Real-world testing</h3><p>Conduct real-world walk observations to surface potential issues.</p></li>
+                    <li><h3>Simulated environment</h3><p>Simulate audio alerts and navigation cues to evaluate timing, clarity, and cognitive load.</p></li>
+                    <li><h3>A/B testing</h3><p>Compare against existing navigation and assistive software.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Future work</h2>
+            <div class="body">
+                <div class="prose"><ul role="list">
+                        <li>Include additional sensing modalities to improve robustness across diverse lighting, weather, and crowd conditions.</li>
+                        <li>Develop user-specific feedback to tailor alerts based on individual preferences, mobility patterns, and contextual needs.</li>
+                        <li>Conduct longitudinal user studies to assess user retention, system usability, reliability, and impact across varied indoor and outdoor environments.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="next grid">
+            <h2 class="title">More work</h2>
+            <article class="card">
+                <div class="label"><h3><a href="snout-and-about.html">Snout &amp; About</a></h3><span>Pet health</span></div>
+                <img src="../images/snout-cover.jpg" width="1200" height="1600" alt="A smiling black, white and tan dog sitting on a bed" style="view-transition-name: snout-and-about" loading="lazy">
+                <p>A pet health tracker to help users care for their pets.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="isomorph.html">Isomorph</a></h3><span>Math learning</span></div>
+                <img src="../images/isomorph-cover.jpg" width="1200" height="1600" alt="Orange and green crocheted ruffles beside a hand-drawn booklet page about hyperbolic planes" style="view-transition-name: isomorph" loading="lazy">
+                <p>A context-aware math learning tool for high school students.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="maharashtrian-thali.html">Maharashtrian Thali</a></h3><span>Web redesign</span></div>
+                <img src="../images/thali-cover.jpg" width="1200" height="1600" alt="Hands with green bangles serving a plate of fried sabudana vada" style="view-transition-name: maharashtrian-thali" loading="lazy">
+                <p>A redesign case study on Maharashtrian catering websites.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="bravo17-dashboard.html">Dashboard design for Bravo17 (industry sponsored project)</a></h3></div>
+                <img src="../images/bravo17-cover.jpg" width="1200" height="1600" alt="The dashboard home screen on a blue pattern, with a panel listing the five steps to create reports" style="view-transition-name: bravo17-dashboard" loading="lazy">
+                <p>A dashboard that turns survey data into reports, with fewer manual steps and errors caught early.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="bottom">
+        <p>&copy; 2026 Ananya Bhide</p>
+        <ul role="list">
+            <li><a href="mailto:abhide33@gatech.edu">abhide33@gatech.edu</a></li>
+            <li><a href="https://www.linkedin.com/in/ananyabhide">LinkedIn</a></li>
+            <li><a href="https://github.com/AnanyaVBhide">GitHub</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

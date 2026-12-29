@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Memo | Ananya Bhide</title>
+    <meta name="description" content="A language learning app that helps grandchildren talk with their long-distance grandparents.">
+    <link rel="preload" href="../fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <header class="top">
+        <a class="name" href="../index.html">Ananya Bhide</a>
+        <nav aria-label="Main">
+            <ul role="list">
+                <li class="about-link"><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#work">Work</a></li>
+                <li><a href="../Resume.pdf" target="_blank" rel="noopener">Resume<span class="sr"> (PDF, opens in a new tab)</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="intro grid">
+            <div class="text">
+                <div>
+                    <h1>Memo</h1>
+                    <p class="lead">A language learning app that helps grandchildren talk with their long-distance grandparents.</p>
+                </div>
+                <dl class="facts"><dt>Team</dt><dd>Echo O’Connor, Mikaela Castillo, Akhila Gadamsetty, Ananya Bhide</dd><dt>My role</dt><dd>UX research, ideation and wireframes, then a solo redesign</dd></dl>
+            </div>
+            <figure><img src="../images/memo-cover.jpg" width="1400" height="1400" alt="A phone showing a Memo lesson about a birthday cake, with Spanish vocabulary, on a pink background" style="view-transition-name: memo"></figure>
+        </section>
+
+        <section class="part grid">
+            <h2>Problem</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Families are increasingly spread out, which cuts into the everyday contact that older and younger generations once had. For families who live across countries, a gap in the heritage language adds another barrier, because using that language is closely tied to emotional connection.</p>
+                    <p><strong>How might we aid younger generations in staying connected with their long-distance grandparents across language and cultural barriers?</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Research</h2>
+            <div class="body">
+                <div class="cols" style="--n: 3">
+                    <div><h3>Observation</h3><p>A 50-minute video call between a grandmother (75) and her granddaughter (19), who is partly fluent in her grandmother’s Spanish.</p></div>
+                    <div><h3>Interviews</h3><p>12 participants: 5 informal and 7 semi-structured interviews with younger and older family members. We clustered the notes in an affinity map.</p></div>
+                    <div><h3>Survey</h3><p>99 complete responses on platforms, frequency of contact, language, and closeness, mostly from university students in the U.S. and India.</p></div>
+                </div>
+                <div class="prose">
+                    <p>Families were already in touch. The harder part was making that contact feel meaningful.</p><ul role="list">
+                        <li>Older relatives, especially grandmothers, usually started and sustained conversations. Younger relatives often fell into a listener role, or reached out because they felt they should.</li>
+                        <li>19 of 99 survey respondents reported a language barrier. They worked around it with emojis, translation apps, gestures, or a relative acting as go-between.</li>
+                        <li>One grandmother avoided asking for translation help because she did not want to be a burden. Another wished her grandchildren would learn her language.</li>
+                        <li>About a third of respondents had trouble finding a time to talk.</li>
+                    </ul>
+                    <p>These workarounds get families around the gap without closing it, so we turned to helping younger family members learn their grandparents’ language. Most of our participants were young adults we reached through our own networks, which limits how far these findings go.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Requirements</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>As a team, we turned the findings into seven design requirements.</p><ul role="list">
+                        <li>Adapt to different cultures instead of assuming one way of being a family.</li>
+                        <li>Support connection without obligation.</li>
+                        <li>Support the ways people already navigate language barriers.</li>
+                        <li>Let family members share experiences without relying on fluent communication.</li>
+                        <li>Help people understand differences in cultural knowledge and generational perspective.</li>
+                        <li>Offer flexible ways to interact, to suit different preferences and abilities.</li>
+                        <li>Let people choose their preferred language and see communication in it.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>My early ideas</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Each of us explored alternatives individually. I used SCAMPER, metaphors, and noun and verb framings of the problem to reach ten ideas, then storyboarded two: a shared <strong>gathering page</strong> for birthdays and festivals, and <strong>Cook Together</strong>, a family cookbook where relatives make the same recipe and share the result, even at different times.</p>
+                </div>
+                <figure><img src="../images/memo-cook-together.jpg" width="1550" height="850" alt="Pencil storyboard in eight frames: someone misses home-cooked food, opens a shared recipe book, picks a recipe, checks and orders ingredients, cooks, takes a photo and shares it" loading="lazy"><figcaption>My storyboard sketch for Cook Together</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Concept</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Together we chose a language learning app built around personal context. A grandchild adds a photo and a story, such as baking a birthday cake. Memo turns it into a short Spanish lesson, then helps them send what they learned to their grandparent through the messaging apps the family already uses. Grandparents don’t need to adopt anything new.</p>
+                </div>
+                <figure><img src="../images/memo-storyboard.jpg" width="1101" height="736" alt="Team storyboard in six frames: Maria struggles to speak Spanish with her grandmother, uploads a photo of her grandmother cooking, practices with a lesson built from it, and later calls her grandmother to talk about the recipe" loading="lazy"><figcaption>Team storyboard by Mikaela Castillo. The app was called Reminisce at this stage.</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Visual language</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Older participants found comfort in physical ways of communicating, and one participant’s family still mails letters to relatives abroad. So Memo looks and feels like a postal service: messages are letters, and milestones are stamps.</p>
+                </div>
+                <ul class="art" role="list" aria-label="Illustrations">
+                    <li><img src="../images/memo-rabbit.webp" width="331" height="420" alt="Rabbit in a postal cap peeking over an edge" loading="lazy"></li>
+                    <li><img src="../images/memo-stamp-carrots.webp" width="389" height="420" alt="Blue stamp with two carrots" loading="lazy"></li>
+                    <li><img src="../images/memo-mailbox.webp" width="281" height="420" alt="Pink mailbox with a daisy beside it" loading="lazy"></li>
+                    <li><img src="../images/memo-stamp-tree.webp" width="324" height="420" alt="Green stamp with a tree on a hill" loading="lazy"></li>
+                    <li><img src="../images/memo-envelope.webp" width="364" height="420" alt="Open envelope" loading="lazy"></li>
+                </ul>
+                <p class="credit">Illustrations by Echo O’Connor and Akhila Gadamsetty</p>
+                <ul class="swatches three" role="list" aria-label="Color palette"><li style="--c: #5D1232; --t: #fff">Deep Berry<br>#5D1232</li><li style="--c: #962753; --t: #fff">Raspberry<br>#962753</li><li style="--c: #B5406B; --t: #fff">Rosa<br>#B5406B</li></ul>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Evaluation plan</h2>
+            <div class="body">
+                <div class="cols" style="--n: 3">
+                    <div><h3>Usability testing</h3><p>Moderated sessions with benchmark tasks: create a lesson plan, learn new phrases, and share progress with family.</p></div>
+                    <div><h3>Observation</h3><p>Watch people use the app where they normally talk to family, to see what helps and what creates friction.</p></div>
+                    <div><h3>Interviews</h3><p>Semi-structured interviews on closeness, confidence with the language, and whether reaching out still feels like an obligation.</p></div>
+                </div>
+                <div class="prose">
+                    <p>This is a plan. We have not run the evaluation yet.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="band">
+            <h2>My redesign: Memo for someone who does not trust the technology</h2>
+            <p>For the final phase, each of us redesigned Memo individually. I read “the technology” as our own AI, and asked: what if someone doesn’t trust the AI that uses your context to teach you what you want to learn?</p>
+        </section>
+
+        <section class="part grid">
+            <h2>Why trust matters</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Will it keep my photos and stories?</h3><p>Someone may have data and privacy concerns about the AI that builds lessons from their photos and stories.</p></div>
+                    <div><h3>Is it teaching me the right thing?</h3><p>Someone may not be confident that the AI translating between them and their family is getting the language right.</p></div>
+                </div>
+                <div class="prose">
+                    <p>Secondary research suggested this doubt is common among young adults.</p><ul role="list">
+                        <li>58% of U.S. adults under 30 think AI will make people worse at forming meaningful relationships (<a href="https://www.pewresearch.org/science/2025/09/17/views-of-ais-impact-on-society-and-human-abilities/">Pew Research Center, 2025</a>).</li>
+                        <li>69% of Gen Z workers put more trust in work done without AI. Only 3% put more trust in work done by AI alone (<a href="https://news.gallup.com/poll/708224/gen-adoption-steady-skepticism-climbs.aspx">Gallup, 2026</a>).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Ideation</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>One interviewee had suggested pairing people who want to learn a language with older speakers who would love someone to talk to. I built on that idea, and used SCAMPER on Omegle and HelloTalk to work out what to borrow and what to avoid. I kept video chat, a topic to start from, and a choice of transcript language. I left out public profiles.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>New requirements</h2>
+            <div class="body">
+                <div class="cols" style="--n: 2">
+                    <div><h3>Human connection first</h3><p>A family member or native speaker is the teacher and verifies the content. AI only assists, and it can be switched off.</p></div>
+                    <div><h3>AI shows its work</h3><p>Anything the technology produces sits next to the original content, so you can check it.</p></div>
+                    <div><h3>Nothing is kept without a choice</h3><p>Words, transcripts, and data are saved only when you choose to save them.</p></div>
+                    <div><h3>Clear consent in settings</h3><p>Every permission says what it’s for in plain words and can be switched on or off.</p></div>
+                    <div><h3>Uploads are optional</h3><p>Pre-made lessons are there for anyone who’d rather not share their media.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid screen">
+            <div class="notes">
+                <h2>Video chat</h2>
+                <p>Practice with a person instead of an AI tutor.</p>
+                <ol role="list">
+                    <li>Video tab in the bottom navigation</li>
+                    <li>Call length, 10 minutes by default</li>
+                    <li>Preferences for safety and comfort</li>
+                    <li>Saved contacts, to call people you already know</li>
+                    <li>While matching, the app shows exactly what it is matching on, and you can cancel anytime</li>
+                </ol>
+                <p class="meets">Requirements met: human connection first, clear consent</p>
+            </div>
+            <div class="phones" tabindex="0" role="region" aria-label="Video chat screens">
+                <img src="../images/memo-video-setup.webp" width="640" height="1347" alt="Video Chat setup screen with call length, who you would like to meet, saved contacts and a Start call button" loading="lazy">
+                <img src="../images/memo-video-matching.webp" width="640" height="1352" alt="Finding a practice partner screen with the chosen preferences, a conversation tip and a Cancel button" loading="lazy">
+            </div>
+        </section>
+
+        <section class="part grid screen">
+            <div class="notes">
+                <h2>Video call</h2>
+                <p>The transcript helps when you need it, and stays out of the way when you don’t.</p>
+                <ol role="list">
+                    <li>A real speaker on the other end of the call</li>
+                    <li>Both languages side by side, so you can check what the AI is transcribing</li>
+                    <li>Choice of transcript language, to match your fluency</li>
+                    <li>The transcript can be turned off entirely</li>
+                    <li>Time left, shown to both speakers</li>
+                </ol>
+                <p class="meets">Requirements met: human connection first, AI shows its work</p>
+            </div>
+            <div class="phones">
+                <img src="../images/memo-video-call.webp" width="640" height="1331" alt="Video call with Carmen, a native speaker, with a live transcript in Spanish and English" loading="lazy">
+            </div>
+        </section>
+
+        <section class="part grid screen">
+            <div class="notes">
+                <h2>Vocabulary list</h2>
+                <p>You decide which words are worth keeping.</p>
+                <ol role="list">
+                    <li>Each word is shown in the sentence it came from</li>
+                    <li>“Save word” or “Not now”, so nothing saves on its own</li>
+                    <li>After the call, words from the transcript are only suggestions</li>
+                    <li>You can add your own words during or after the call</li>
+                </ol>
+                <p class="meets">Requirements met: AI shows its work, nothing is kept without a choice</p>
+            </div>
+            <div class="phones" tabindex="0" role="region" aria-label="Vocabulary list screens">
+                <img src="../images/memo-save-word.webp" width="640" height="1347" alt="Word card for sabor, meaning flavor or taste, with Not now and Save word buttons" loading="lazy">
+                <img src="../images/memo-call-summary.webp" width="640" height="1352" alt="Call summary listing four words from the call, each with a Save button, and an option to add a word manually" loading="lazy">
+            </div>
+        </section>
+
+        <section class="part grid screen">
+            <div class="notes">
+                <h2>Privacy and data</h2>
+                <p>A new section in Settings puts every permission in one place.</p>
+                <ol role="list">
+                    <li>Every permission can be turned on or off</li>
+                    <li>Data can stay on this device, in the cloud, or both</li>
+                    <li>Call transcripts can be deleted automatically after 30 days</li>
+                    <li>Consent to AI processing is explicit</li>
+                    <li>You can download or delete your data</li>
+                </ol>
+                <p class="meets">Requirements met: nothing is kept without a choice, clear consent</p>
+            </div>
+            <div class="phones">
+                <img src="../images/memo-privacy.webp" width="640" height="1347" alt="Privacy and data settings with switches for device access, storage, transcripts and AI processing" loading="lazy">
+            </div>
+        </section>
+
+        <section class="part grid screen">
+            <div class="notes">
+                <h2>Pre-made lessons</h2>
+                <p>Start learning without uploading anything.</p>
+                <ol role="list">
+                    <li>“Explore pre-made lessons on Memo” on the home screen</li>
+                    <li>A note that these lessons are not personalized</li>
+                    <li>Topics to pick from</li>
+                    <li>A word list you build yourself</li>
+                    <li>Practice continues like any other lesson</li>
+                </ol>
+                <p class="meets">Requirements met: uploads are optional</p>
+            </div>
+            <div class="phones" tabindex="0" role="region" aria-label="Pre-made lessons screens">
+                <img src="../images/memo-lessons-home.webp" width="640" height="1340" alt="Home screen with a stack of lessons and a link to explore pre-made lessons" loading="lazy">
+                <img src="../images/memo-lessons-explore.webp" width="640" height="1339" alt="Explore lessons screen with topics such as food, travel and family, and four lesson plans" loading="lazy">
+                <img src="../images/memo-lessons-market.webp" width="640" height="1337" alt="At the market lesson with a scenario and a list of Spanish words to save" loading="lazy">
+            </div>
+        </section>
+
+        <p class="credit indent">The people in these screens are AI-generated placeholders. I did the ideation, research and visual design without AI, then used Claude to generate sample content, digitize hand-drawn components, update the navigation bar, and assemble the prototype from my design file.</p>
+
+        <section class="part grid">
+            <h2>My contribution</h2>
+            <div class="body">
+                <div class="prose"><ul role="list">
+                        <li>Contributed to the design requirements and evaluation methods.</li>
+                        <li>Made a mood board focused on user feelings and accessibility.</li>
+                        <li>Developed ideas for the app’s functionality and how it works across messaging platforms.</li>
+                        <li>Designed the first high-fidelity wireframes for the lesson plan and practice screens.</li>
+                        <li>Did the full redesign on my own, from research to prototype.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="part grid">
+            <h2>Tools</h2>
+            <div class="body">
+                <div class="prose">
+                    <p>Figma</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="next grid">
+            <h2 class="title">More work</h2>
+            <article class="card">
+                <div class="label"><h3><a href="pathfinder.html">Pathfinder</a></h3><span>Accessibility</span></div>
+                <img src="../images/pathfinder-cover.jpg" width="1200" height="1600" alt="Yellow tactile paving that turns a corner, with a white cane resting on the raised dots" style="view-transition-name: pathfinder" loading="lazy">
+                <p>Helping visually impaired individuals navigate dynamic environments.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="snout-and-about.html">Snout &amp; About</a></h3><span>Pet health</span></div>
+                <img src="../images/snout-cover.jpg" width="1200" height="1600" alt="A smiling black, white and tan dog sitting on a bed" style="view-transition-name: snout-and-about" loading="lazy">
+                <p>A pet health tracker to help users care for their pets.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="isomorph.html">Isomorph</a></h3><span>Math learning</span></div>
+                <img src="../images/isomorph-cover.jpg" width="1200" height="1600" alt="Orange and green crocheted ruffles beside a hand-drawn booklet page about hyperbolic planes" style="view-transition-name: isomorph" loading="lazy">
+                <p>A context-aware math learning tool for high school students.</p>
+            </article>
+            <article class="card">
+                <div class="label"><h3><a href="maharashtrian-thali.html">Maharashtrian Thali</a></h3><span>Web redesign</span></div>
+                <img src="../images/thali-cover.jpg" width="1200" height="1600" alt="Hands with green bangles serving a plate of fried sabudana vada" style="view-transition-name: maharashtrian-thali" loading="lazy">
+                <p>A redesign case study on Maharashtrian catering websites.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="bottom">
+        <p>&copy; 2026 Ananya Bhide</p>
+        <ul role="list">
+            <li><a href="mailto:abhide33@gatech.edu">abhide33@gatech.edu</a></li>
+            <li><a href="https://www.linkedin.com/in/ananyabhide">LinkedIn</a></li>
+            <li><a href="https://github.com/AnanyaVBhide">GitHub</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
